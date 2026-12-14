@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-27",
+  "model": "ollama:qwen3:4b-instruct-2507-q4_K_M",
+  "checks": "passed",
+  "booking_slot": "S-PR1-1112-0900",
+  "queues": {
+    "M001": "front_desk",
+    "M026": "urgent_nurse"
+  },
+  "audit_entries": 4,
+  "simulated_drafts": 1,
+  "sql_integrity": "ok"
+}

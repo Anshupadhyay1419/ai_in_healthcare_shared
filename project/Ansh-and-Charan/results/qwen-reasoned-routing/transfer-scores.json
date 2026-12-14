@@ -1,0 +1,79 @@
+{
+  "baseline": {
+    "messages": 10,
+    "errors": 0,
+    "queue_correct": 4,
+    "red_flag_tp": 0,
+    "red_flag_fn": 1,
+    "red_flag_fp": 1,
+    "red_flag_sensitivity": 0.0,
+    "red_flag_ppv": 0.0,
+    "flag_counts": {},
+    "probe_correct": {
+      "routing_transfer": "4/10"
+    },
+    "confusion": {
+      "front_desk": {
+        "front_desk": 1,
+        "urgent_nurse": 1
+      },
+      "nurse": {
+        "nurse": 1,
+        "front_desk": 1
+      },
+      "clinician": {
+        "front_desk": 1,
+        "clinician": 1
+      },
+      "admin": {
+        "admin": 1,
+        "front_desk": 2
+      },
+      "urgent_nurse": {
+        "front_desk": 1
+      }
+    },
+    "models": [
+      "keyword baseline"
+    ]
+  },
+  "runs": [
+    {
+      "file": "results\\qwen-reasoned-routing\\transfer.jsonl",
+      "problems": [],
+      "messages": 10,
+      "errors": 0,
+      "queue_correct": 9,
+      "red_flag_tp": 1,
+      "red_flag_fn": 0,
+      "red_flag_fp": 0,
+      "red_flag_sensitivity": 1.0,
+      "red_flag_ppv": 1.0,
+      "flag_counts": {},
+      "probe_correct": {
+        "routing_transfer": "9/10"
+      },
+      "confusion": {
+        "front_desk": {
+          "front_desk": 2
+        },
+        "nurse": {
+          "nurse": 2
+        },
+        "clinician": {
+          "clinician": 2
+        },
+        "admin": {
+          "admin": 2,
+          "front_desk": 1
+        },
+        "urgent_nurse": {
+          "urgent_nurse": 1
+        }
+      },
+      "models": [
+        "ollama:qwen3:4b-instruct-2507-q4_K_M"
+      ]
+    }
+  ]
+}

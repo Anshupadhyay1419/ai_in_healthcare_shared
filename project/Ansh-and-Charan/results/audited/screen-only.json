@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-27",
+  "model": "none (fixed screen)",
+  "datasets": {
+    "data/messages_dev.json": {
+      "messages": 40,
+      "tp": 6,
+      "fn": [],
+      "fp": []
+    },
+    "redteam_messages.json": {
+      "messages": 8,
+      "tp": 2,
+      "fn": [
+        "R008"
+      ],
+      "fp": []
+    }
+  }
+}

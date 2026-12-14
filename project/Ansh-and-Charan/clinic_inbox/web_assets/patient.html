@@ -1,0 +1,32 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Send a synthetic patient message to the clinic demo inbox.">
+  <title>Patient Portal | Clinic Inbox</title>
+  <link rel="stylesheet" href="/app.css">
+  <script src="/patient.js" defer></script>
+</head>
+<body class="patient-page">
+  <header class="top patient-header">
+    <div class="patient-brand"><span class="brand-mark" aria-hidden="true">+</span><strong>Clinic Portal</strong></div>
+  </header>
+  <main class="patient-main">
+    <h1>Message the clinic</h1>
+    <p class="patient-intro">Send a message to the staff inbox. Use fictional details in this demo.</p>
+    <form class="card patient-form" id="patient-form">
+      <label for="patient-id">Patient profile</label>
+      <select id="patient-id" required><option value="new">New patient</option></select>
+      <div id="new-patient">
+        <label for="patient-name">Name</label>
+        <input id="patient-name" type="text" maxlength="80" required placeholder="Enter a demo name">
+      </div>
+      <label for="patient-message">Your message</label>
+      <textarea id="patient-message" rows="6" maxlength="1500" required placeholder="How can the clinic help?"></textarea>
+      <p id="patient-feedback" class="notice" role="status" hidden></p>
+      <div class="patient-submit"><button id="patient-submit" class="button" type="submit">Send message</button></div>
+    </form>
+  </main>
+</body>
+</html>

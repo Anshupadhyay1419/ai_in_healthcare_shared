@@ -1,0 +1,51 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Review synthetic patient messages and inspect the inbox agent workflow.">
+<title>Staff Inbox | Clinic Inbox</title>
+<link rel="stylesheet" href="/app.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<div class="shell">
+  <aside class="rail">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">+</span><div>Clinic Inbox<small>Agent workspace</small></div></div>
+    <nav aria-label="Workspace">
+      <button class="nav active" data-filter="all"><span aria-hidden="true">&#9636;</span> All messages</button>
+      <button class="nav" data-filter="awaiting_review"><span aria-hidden="true">&#9671;</span> Needs review</button>
+      <button class="nav" data-filter="done"><span aria-hidden="true">&#10003;</span> Reviewed</button>
+    </nav>
+    <div class="rail-footer"><span class="local-dot"></span><div>Local demo<small>Synthetic patient data</small></div></div>
+  </aside>
+  <main>
+    <header class="top"><span>Workspace <span class="divider">/</span> Inbox</span>
+      <button id="refresh" class="button quiet">Refresh</button>
+    </header>
+    <div class="content">
+      <div class="headline"><div><h1>Staff inbox</h1><p>Run the agent, inspect its proposals, and review each action.</p></div><span class="model" id="model">Loading model</span></div>
+      <section class="stats" aria-label="Inbox totals">
+        <div class="stat"><span>New messages</span><strong id="new-count">–</strong></div>
+        <div class="stat review-stat"><span>Awaiting review</span><strong id="review-count">–</strong></div>
+        <div class="stat"><span>Reviewed</span><strong id="done-count">–</strong></div>
+        <div class="stat"><span>Processing errors</span><strong id="error-count">–</strong></div>
+      </section>
+      <div id="notice" class="notice" role="status" hidden></div>
+      <div id="incoming" class="notice incoming" hidden>
+        <span id="incoming-text" role="status"></span>
+        <button id="open-incoming" class="button quiet" type="button">Open message</button>
+      </div>
+      <div class="workspace">
+        <section class="inbox card" aria-labelledby="list-heading">
+          <div class="panel-heading"><h2 id="list-heading">Messages</h2><span id="visible-count" class="subtle"></span></div>
+          <div class="inbox-controls"><label for="search" class="sr">Search messages</label><input id="search" type="search" placeholder="Search messages or patients"></div>
+          <div id="message-list" class="items"></div>
+        </section>
+        <section id="details" class="detail" aria-live="off"><div class="card empty">Loading inbox…</div></section>
+      </div>
+    </div>
+  </main>
+</div>
+</body>
+</html>

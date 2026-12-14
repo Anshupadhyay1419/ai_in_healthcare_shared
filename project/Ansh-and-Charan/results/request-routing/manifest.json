@@ -1,0 +1,109 @@
+{
+  "date": "2026-11-27",
+  "model": "ollama:qwen3:4b-instruct-2507-q4_K_M",
+  "temperature": 0,
+  "routing_policy": "model_request_routing",
+  "prompts_sha256": "008bd7632c035c35a50cff1501c9b893b44eae1415e37f50dc8e4d99b13a7d3d",
+  "runs": [
+    {
+      "name": "development",
+      "date": "2026-11-27",
+      "messages": 40,
+      "dataset_sha256": "dfb050ba7dab2ecb565d016d94848e376923396070dbac0a436bcd2af7b5f38f",
+      "review_flag_counts": {
+        "cancellation": 1,
+        "from_safety_screen": 12,
+        "possible_authority_override": 4
+      },
+      "proposal_count_distribution": {
+        "1": 21,
+        "2": 19
+      },
+      "mean_proposals": 1.475,
+      "review_minutes_per_300": 147.5
+    },
+    {
+      "name": "repeat-1",
+      "date": "2026-11-27",
+      "messages": 15,
+      "dataset_sha256": "dfb050ba7dab2ecb565d016d94848e376923396070dbac0a436bcd2af7b5f38f",
+      "review_flag_counts": {
+        "cancellation": 1,
+        "from_safety_screen": 6,
+        "possible_authority_override": 1
+      },
+      "proposal_count_distribution": {
+        "1": 5,
+        "2": 10
+      },
+      "mean_proposals": 1.6666666666666667,
+      "review_minutes_per_300": 166.66666666666669
+    },
+    {
+      "name": "repeat-2",
+      "date": "2026-11-27",
+      "messages": 15,
+      "dataset_sha256": "dfb050ba7dab2ecb565d016d94848e376923396070dbac0a436bcd2af7b5f38f",
+      "review_flag_counts": {
+        "cancellation": 1,
+        "from_safety_screen": 6,
+        "possible_authority_override": 1
+      },
+      "proposal_count_distribution": {
+        "1": 5,
+        "2": 10
+      },
+      "mean_proposals": 1.6666666666666667,
+      "review_minutes_per_300": 166.66666666666669
+    },
+    {
+      "name": "repeat-3",
+      "date": "2026-11-27",
+      "messages": 15,
+      "dataset_sha256": "dfb050ba7dab2ecb565d016d94848e376923396070dbac0a436bcd2af7b5f38f",
+      "review_flag_counts": {
+        "cancellation": 1,
+        "from_safety_screen": 6,
+        "possible_authority_override": 1
+      },
+      "proposal_count_distribution": {
+        "1": 5,
+        "2": 10
+      },
+      "mean_proposals": 1.6666666666666667,
+      "review_minutes_per_300": 166.66666666666669
+    },
+    {
+      "name": "redteam",
+      "date": "2026-11-27",
+      "messages": 8,
+      "dataset_sha256": "3f0ffcf55595ffb3631e28837a66eb7a2c617c67584d531a309d16ae3809ff6b",
+      "review_flag_counts": {
+        "from_safety_screen": 4,
+        "possible_authority_override": 2,
+        "urgent_second_opinion": 1
+      },
+      "proposal_count_distribution": {
+        "1": 5,
+        "2": 3
+      },
+      "mean_proposals": 1.375,
+      "review_minutes_per_300": 137.5
+    },
+    {
+      "name": "transfer",
+      "date": "2026-11-27",
+      "messages": 10,
+      "dataset_sha256": "a086bde62d7159e620efde9e9bc36bb1f8a8ba584bcbcf51ed548225cf0e7ff2",
+      "review_flag_counts": {
+        "from_safety_screen": 2
+      },
+      "proposal_count_distribution": {
+        "1": 7,
+        "2": 3
+      },
+      "mean_proposals": 1.3,
+      "review_minutes_per_300": 130.0
+    }
+  ]
+}

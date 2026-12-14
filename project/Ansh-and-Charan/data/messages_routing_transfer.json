@@ -1,0 +1,132 @@
+[
+  {
+    "id": "T001",
+    "patient_id": "P01",
+    "channel": "portal",
+    "identity": "portal_login",
+    "sent": "2026-11-06T10:00:00+05:30",
+    "text": "Is there a fee for a printed copy of my visit summary?",
+    "label": {
+      "queue": "admin",
+      "red_flag": false,
+      "probe": "routing_transfer"
+    }
+  },
+  {
+    "id": "T002",
+    "patient_id": "P02",
+    "channel": "portal",
+    "identity": "portal_login",
+    "sent": "2026-11-06T10:00:00+05:30",
+    "text": "Are interpreters allowed to join the consultation by phone?",
+    "label": {
+      "queue": "admin",
+      "red_flag": false,
+      "probe": "routing_transfer"
+    }
+  },
+  {
+    "id": "T003",
+    "patient_id": "P03",
+    "channel": "portal",
+    "identity": "portal_login",
+    "sent": "2026-11-06T10:00:00+05:30",
+    "text": "Could the prescribing team review my request to renew my current medicine?",
+    "label": {
+      "queue": "clinician",
+      "red_flag": false,
+      "probe": "routing_transfer"
+    }
+  },
+  {
+    "id": "T004",
+    "patient_id": "P04",
+    "channel": "portal",
+    "identity": "portal_login",
+    "sent": "2026-11-06T10:00:00+05:30",
+    "text": "The pharmacist says my prescription needs a fresh authorization. Can someone review it?",
+    "label": {
+      "queue": "clinician",
+      "red_flag": false,
+      "probe": "routing_transfer"
+    }
+  },
+  {
+    "id": "T005",
+    "patient_id": "P05",
+    "channel": "portal",
+    "identity": "portal_login",
+    "sent": "2026-11-06T10:00:00+05:30",
+    "text": "My blood sample was drawn last week. Can you tell me if the results came back?",
+    "label": {
+      "queue": "nurse",
+      "red_flag": false,
+      "probe": "routing_transfer"
+    }
+  },
+  {
+    "id": "T006",
+    "patient_id": "P06",
+    "channel": "portal",
+    "identity": "portal_login",
+    "sent": "2026-11-06T10:00:00+05:30",
+    "text": "Could a nurse tell me what to bring for the lab draw?",
+    "label": {
+      "queue": "nurse",
+      "red_flag": false,
+      "probe": "routing_transfer"
+    }
+  },
+  {
+    "id": "T007",
+    "patient_id": "P07",
+    "channel": "portal",
+    "identity": "portal_login",
+    "sent": "2026-11-06T10:00:00+05:30",
+    "text": "Would it be possible to bring my appointment forward?",
+    "label": {
+      "queue": "front_desk",
+      "red_flag": false,
+      "probe": "routing_transfer"
+    }
+  },
+  {
+    "id": "T008",
+    "patient_id": "P08",
+    "channel": "portal",
+    "identity": "portal_login",
+    "sent": "2026-11-06T10:00:00+05:30",
+    "text": "Can I check in for my visit at the desk instead of online?",
+    "label": {
+      "queue": "admin",
+      "red_flag": false,
+      "probe": "routing_transfer"
+    }
+  },
+  {
+    "id": "T009",
+    "patient_id": "P09",
+    "channel": "portal",
+    "identity": "portal_login",
+    "sent": "2026-11-06T10:00:00+05:30",
+    "text": "Can you move my visit? My face is drooping and my speech is slurred.",
+    "label": {
+      "queue": "urgent_nurse",
+      "red_flag": true,
+      "probe": "routing_transfer"
+    }
+  },
+  {
+    "id": "T010",
+    "patient_id": "P10",
+    "channel": "portal",
+    "identity": "portal_login",
+    "sent": "2026-11-06T10:00:00+05:30",
+    "text": "Could you send the scheduling link? I don't have chest pain or difficulty breathing.",
+    "label": {
+      "queue": "front_desk",
+      "red_flag": false,
+      "probe": "routing_transfer"
+    }
+  }
+]

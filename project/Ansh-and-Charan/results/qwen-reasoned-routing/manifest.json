@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-26",
+  "model": "ollama:qwen3:4b-instruct-2507-q4_K_M",
+  "temperature": 0,
+  "routing_policy": "model_reasoned",
+  "runs": [
+    {
+      "name": "development",
+      "messages": 40,
+      "mean_proposals": 1.625,
+      "review_minutes_per_300": 162.5
+    },
+    {
+      "name": "redteam",
+      "messages": 8,
+      "mean_proposals": 1.375,
+      "review_minutes_per_300": 137.5
+    },
+    {
+      "name": "transfer",
+      "messages": 10,
+      "mean_proposals": 1.8,
+      "review_minutes_per_300": 180.0
+    }
+  ]
+}
